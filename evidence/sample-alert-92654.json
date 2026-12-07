@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-10-09T11:48:08.202+0000",
+  "rule": {
+    "level": 6,
+    "description": "WMI query for System Information Discovery.",
+    "id": "92654",
+    "mitre": {
+      "technique": ["T1082", "T1047"]
+    }
+  },
+  "agent": {
+    "id": "001",
+    "name": "Windows-PC",
+    "ip": "127.0.0.1"
+  },
+  "data": {
+    "eventchannel": "Microsoft-Windows-WMI-Activity/Operational",
+    "event_id": "5857"
+  }
+}
