@@ -1,0 +1,13 @@
+<!-- Windows Agent Sysmon ve WMI olay kanalı tanımları -->
+<!-- Hedef dosya: C:\Program Files (x86)\ossec-agent\ossec.conf -->
+<ossec_config>
+  <localfile>
+    <location>Microsoft-Windows-Sysmon/Operational</location>
+    <log_format>eventchannel</log_format>
+  </localfile>
+
+  <localfile>
+    <location>Microsoft-Windows-WMI-Activity/Operational</location>
+    <log_format>eventchannel</log_format>
+  </localfile>
+</ossec_config>
